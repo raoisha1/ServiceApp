@@ -12,7 +12,7 @@ React-based operator console for the customer service AI assistant.
    ```bash
    npm run dev
    ```
-3. Ensure the Spring Boot backend runs on http://localhost:8080 so the `/api` proxy can forward requests once endpoints exist.
+3. Ensure the Spring Boot backend runs on http://localhost:8080 (`cd ../backend && ./gradlew bootRun`) so the `/api` proxy can forward requests.
 
 ## Available Scripts
 
@@ -40,4 +40,4 @@ frontend/
 └── vite.config.js
 ```
 
-Mock data powers the chat view for now. Replace with real API calls once backend endpoints are available.
+The app fetches live conversation data from the backend and can request AI replies via the **Ask AI** action.

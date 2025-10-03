@@ -12,18 +12,24 @@ Provide support engineers with a unified console where they can review conversat
 - **Testing**: Spring Boot Test + MockMvc, Jest not yet configured for the frontend
 - **Build / Tooling**: Gradle, npm, Docker Compose for local Postgres
 
+## Repository Layout
+- `backend/` – Spring Boot project (Gradle wrapper, Java sources, tests)
+- `frontend/` – React operator console (Vite, JSX components)
+- `docker-compose.yml` – Local Postgres instance for development
+
 ## Getting Started
 1. Start Postgres
    ```bash
    docker compose up -d
    ```
-2. Install dependencies and start the backend
+2. Run the backend
    ```bash
+   cd backend
    ./gradlew bootRun
    ```
 3. Install the frontend deps and run the dev server
    ```bash
-   cd frontend
+   cd ../frontend
    npm install
    npm run dev
    ```
